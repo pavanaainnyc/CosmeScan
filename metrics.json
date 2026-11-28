@@ -1,0 +1,59 @@
+{
+  "model": "IngredientNet (character CNN + residual blocks + BiLSTM + attention)",
+  "device": "cpu",
+  "seed": 0,
+  "epochs": 15,
+  "dataset_rows": 12908,
+  "excluded_missing_text_rows": 12,
+  "split": {
+    "train": {
+      "rows": 1472,
+      "source_rows": 7809,
+      "canonical_ingredients": 46
+    },
+    "validation": {
+      "rows": 480,
+      "source_rows": 2550,
+      "canonical_ingredients": 15
+    },
+    "test": {
+      "rows": 480,
+      "source_rows": 2549,
+      "canonical_ingredients": 15
+    }
+  },
+  "sampled_rows_per_ingredient": 32,
+  "test": {
+    "risk_accuracy": 0.3145833333333333,
+    "risk_macro_f1": 0.2609015942765354,
+    "concern_micro_f1": 0.026392961876832845,
+    "concern_macro_f1": 0.013888888888888888,
+    "risk_confusion_matrix": [
+      [
+        112,
+        2,
+        14,
+        32
+      ],
+      [
+        26,
+        31,
+        1,
+        38
+      ],
+      [
+        79,
+        3,
+        1,
+        13
+      ],
+      [
+        67,
+        2,
+        52,
+        7
+      ]
+    ]
+  },
+  "label_provenance": "Synthetic labels generated from the illustrative knowledge base in kb.py; not clinically validated."
+}

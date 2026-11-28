@@ -1,0 +1,10 @@
+ README.md                         |  10 [32m++[m[31m-[m
+ app.py                            |  26 [32m++++++[m[31m--[m
+ compare_ocr.py                    |  82 [32m+++++++++++++++++++++++[m
+ ingredient_text.py                |  42 [32m++++++++++++[m
+ ocr_infer.py                      | 134 [32m++++++++++++++++++++++++++++++++++++[m[31m--[m
+ predictor.py                      |  48 [32m++++++++++[m[31m----[m
+ requirements.txt                  |  49 [32m+++++++++++[m[31m---[m
+ static/index.html                 |  61 [32m+++++++++++++[m[31m----[m
+ tests/test_ingredient_pipeline.py | 111 [32m+++++++++++++++++++++++++++++++[m
+ 9 files changed, 515 insertions(+), 48 deletions(-)
